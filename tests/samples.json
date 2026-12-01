@@ -1,0 +1,2914 @@
+{
+  "_comment": "Unlicense | 公开输入、预期结果与驱动用例。题号是 cases 的键。每组在独立临时目录运行。",
+  "cases": {
+    "Q01": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q01.py",
+            "stdin": "2001 1000 7\n",
+            "stdout": "3 21\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q01.py",
+            "stdin": "0 1000 7\n",
+            "stdout": "0 0\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "补充边界",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q01.py",
+            "stdin": "1000 1000 0\n",
+            "stdout": "1 0\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q02": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q02.py",
+            "stdin": "3661005\n",
+            "stdout": "1:01:01.005\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q02.py",
+            "stdin": "5\n",
+            "stdout": "0:00:00.005\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "补充边界",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q02.py",
+            "stdin": "90000000\n",
+            "stdout": "25:00:00.000\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q03": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q03.py",
+            "stdin": "100 100 10 0\n",
+            "stdout": "BUSY\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q03.py",
+            "stdin": "5 1 11 1\n",
+            "stdout": "PAUSED\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "补充边界",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q03.py",
+            "stdin": "1 1 11 0\n",
+            "stdout": "BUSY\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "合法上限",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q03.py",
+            "stdin": "1 1 9 0\n",
+            "stdout": "ACCEPTED\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q04": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q04.py",
+            "stdin": "20 8\n4 9 0\n",
+            "stdout": "0 1\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q04.py",
+            "stdin": "20 8\n\n",
+            "stdout": "12 0\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "补充边界",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q04.py",
+            "stdin": "3 8\n0\n",
+            "stdout": "0 5\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q05": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q05.py",
+            "stdin": " Python , ,RAG,tool-use, python\n",
+            "stdout": "python|rag|tool-use|python\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q05.py",
+            "stdin": " , , \n",
+            "stdout": "EMPTY\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q06": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q06.py",
+            "stdin": "  /FiNd   python  typing\n",
+            "stdout": "SEARCH python  typing\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q06.py",
+            "stdin": "/find\n",
+            "stdout": "MISSING_QUERY\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "补充边界",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q06.py",
+            "stdin": "/help extra\n",
+            "stdout": "INVALID\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q07": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q07.py",
+            "stdin": "5\n建立检索索引\n",
+            "stdout": "建立检索…\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q07.py",
+            "stdin": "0\n保留\n",
+            "stdout": "\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "补充边界",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q07.py",
+            "stdin": "5\n 保留 \n",
+            "stdout": " 保留 \n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q08": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q08.py",
+            "stdin": "7 3\nFAIL\nFAIL\nOK\nFAIL\nFAIL\nFAIL\nFAIL\n",
+            "stdout": "4\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q08.py",
+            "stdin": "2 3\nFAIL\nFAIL\n",
+            "stdout": "0\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "补充边界",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q08.py",
+            "stdin": "1 1\nFAIL\n",
+            "stdout": "1\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q09": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q09.py",
+            "stdin": " OK\nretry\n\ntimeout\nFAIL\n",
+            "stdout": "ok 1\nretry 1\nfail 1\ninvalid 1\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q09.py",
+            "stdin": "",
+            "stdout": "ok 0\nretry 0\nfail 0\ninvalid 0\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q10": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q10.py",
+            "stdin": "d9 d2 d9 D2\nd2 d3 d1\n",
+            "stdout": "d9 d2 D2 d3 d1\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q10.py",
+            "stdin": "\n\n",
+            "stdout": "EMPTY\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q11": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q11.py",
+            "stdin": " RAG , tool,python,rag, , PYTHON\n",
+            "stdout": "python 2\nrag 2\ntool 1\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q11.py",
+            "stdin": " ,\n",
+            "stdout": "EMPTY\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q12": [
+      {
+        "name": "题面输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q12.py",
+            "stdin": "0 6 3 4\n",
+            "stdout": "4 13 0 6 3\n",
+            "args": []
+          }
+        ]
+      },
+      {
+        "name": "边界输入",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q12.py",
+            "stdin": "\n",
+            "stdout": "0 0 - - -\n",
+            "args": []
+          }
+        ]
+      }
+    ],
+    "Q13": [
+      {
+        "name": "非 ASCII 分隔",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q13 import search_terms\nprint(json.dumps(search_terms(\"RAG_v2，Doc-42 + RAG Café\"), ensure_ascii=False))",
+            "json": [
+              "rag",
+              "v2",
+              "doc",
+              "42",
+              "rag",
+              "caf"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "空文本",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q13 import search_terms\nprint(json.dumps(search_terms(\"\"), ensure_ascii=False))",
+            "json": []
+          }
+        ]
+      }
+    ],
+    "Q14": [
+      {
+        "name": "重复词只加一次",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q14 import score_overlap\nprint(json.dumps(score_overlap(\"RAG rag v2\", \"V2 retrieval for RAG\"), ensure_ascii=False))",
+            "json": 2
+          }
+        ]
+      },
+      {
+        "name": "颠倒与无共有词",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q14 import score_overlap\nprint(json.dumps([score_overlap(\"tool\", \"RAG\"), score_overlap(\"rag\", \"RAG tools\") == score_overlap(\"RAG tools\", \"rag\")], ensure_ascii=False))",
+            "json": [
+              0,
+              true
+            ]
+          }
+        ]
+      }
+    ],
+    "Q15": [
+      {
+        "name": "合并命中项并排序",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q15 import top_sources\nprint(json.dumps(top_sources([(\"b\",4),(\"a\",4),(\"b\",2),(\"c\",7)],3), ensure_ascii=False))",
+            "json": [
+              [
+                "c",
+                7
+              ],
+              [
+                "a",
+                4
+              ],
+              [
+                "b",
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "负分仍可入选",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q15 import top_sources\nprint(json.dumps(top_sources([(\"z\",-2),(\"b\",-1)],9), ensure_ascii=False))",
+            "json": [
+              [
+                "b",
+                -1
+              ],
+              [
+                "z",
+                -2
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "Q16": [
+      {
+        "name": "保留重叠位置",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q16 import chunk_text\nprint(json.dumps(chunk_text(\"检索很实用\",3,1), ensure_ascii=False))",
+            "json": [
+              [
+                0,
+                3,
+                "检索很"
+              ],
+              [
+                2,
+                5,
+                "很实用"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "重叠过大",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q16 import chunk_text\ntry:\n    chunk_text(\"x\",2,2)\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      }
+    ],
+    "Q17": [
+      {
+        "name": "跳过大图块并保留零长度",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q17 import pack_context\nprint(json.dumps(pack_context([(\"a\",4),(\"b\",6),(\"c\",2),(\"d\",0)],6), ensure_ascii=False))",
+            "json": [
+              [
+                "a",
+                "c",
+                "d"
+              ],
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "预算为零",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q17 import pack_context\nprint(json.dumps(pack_context([(\"a\",1),(\"b\",0)],0), ensure_ascii=False))",
+            "json": [
+              [
+                "b"
+              ],
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "Q18": [
+      {
+        "name": "相邻标记和重复标记",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q18 import extract_citations\nprint(json.dumps(extract_citations(\"[doc:a][doc:b_2] [doc:a] [doc:Ä]\"), ensure_ascii=False))",
+            "json": [
+              "a",
+              "b_2"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "只接受 ASCII 编号",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q18 import extract_citations\nprint(json.dumps(extract_citations(\"[doc:a０] [doc:À1] [doc:A-1] [doc:1a]\"), ensure_ascii=False))",
+            "json": [
+              "A-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "Q19": [
+      {
+        "name": "已知和未知引用",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q19 import review_citations\nprint(json.dumps(review_citations(\"[doc:b] [doc:x] [doc:a] [doc:x]\",[\"a\",\"b\"]), ensure_ascii=False))",
+            "json": {
+              "valid": [
+                "b",
+                "a"
+              ],
+              "unknown": [
+                "x"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "没有允许的编号",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q19 import review_citations\nprint(json.dumps(review_citations(\"[doc:d1]\",[]), ensure_ascii=False))",
+            "json": {
+              "valid": [],
+              "unknown": [
+                "d1"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "Q20": [
+      {
+        "name": "匹配全部标签",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q20 import find_by_tags\nprint(json.dumps(find_by_tags({\"d2\":[\"nlp\",\"rag\"],\"d1\":[\"RAG\"]},[\" rag \",\"NLP\"]), ensure_ascii=False))",
+            "json": [
+              "d2"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "空查询与缺少标签",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q20 import find_by_tags\nprint(json.dumps([find_by_tags({\"a\":[\"x\"]},[]),find_by_tags({\"a\":[\"x\"]},[\"z\"])], ensure_ascii=False))",
+            "json": [
+              [],
+              []
+            ]
+          }
+        ]
+      }
+    ],
+    "Q21": [
+      {
+        "name": "按词和编号排序",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q21 import build_postings\nprint(json.dumps(list(build_postings({\"b\":\"RAG rag v2\",\"a\":\"search rag\",\"c\":\"\"}).items()), ensure_ascii=False))",
+            "json": [
+              [
+                "rag",
+                [
+                  "a",
+                  "b"
+                ]
+              ],
+              [
+                "search",
+                [
+                  "a"
+                ]
+              ],
+              [
+                "v2",
+                [
+                  "b"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "只有分隔字符",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q21 import build_postings\nprint(json.dumps(build_postings({\"x\":\"中文__!\"}), ensure_ascii=False))",
+            "json": {}
+          }
+        ]
+      }
+    ],
+    "Q22": [
+      {
+        "name": "顺序和重复结果",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q22 import reconcile\nprint(json.dumps(reconcile([\"a\",\"b\"],[(\"x\",1),(\"a\",0),(\"a\",7),(\"x\",2)]), ensure_ascii=False))",
+            "json": {
+              "received": [
+                [
+                  "a",
+                  0
+                ]
+              ],
+              "missing": [
+                "b"
+              ],
+              "unexpected": [
+                "x"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "没有请求",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q22 import reconcile\nprint(json.dumps(reconcile([], [(\"x\",True)]), ensure_ascii=False))",
+            "json": {
+              "received": [],
+              "missing": [],
+              "unexpected": [
+                "x"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "Q23": [
+      {
+        "name": "两份一次性输入",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q23 import join_documents\nprint(json.dumps(join_documents(iter([\"d2\",\"d1\"]),iter([\"索引\",\"\"])), ensure_ascii=False))",
+            "json": [
+              {
+                "id": "d2",
+                "text": "索引"
+              },
+              {
+                "id": "d1",
+                "text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "长度不同",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q23 import join_documents\ntry:\n    join_documents(iter([\"d1\"]),iter([]))\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      }
+    ],
+    "Q24": [
+      {
+        "name": "跨调用互不影响",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q24 import append_message\nprint(json.dumps([append_message(\"first\"),append_message(\"second\")], ensure_ascii=False))",
+            "json": [
+              [
+                "first"
+              ],
+              [
+                "second"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "保护传入历史",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q24 import append_message\nsource = [\"old\"]\nnew = append_message(\"new\",source)\nassert source == [\"old\"] and new == [\"old\",\"new\"] and new is not source"
+          }
+        ]
+      }
+    ],
+    "Q25": [
+      {
+        "name": "覆盖空值和保留其他项",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q25 import resolve_config\nprint(json.dumps(resolve_config({\"nested\":{\"a\":1,\"b\":2},\"x\":[1]},{\"nested\":{\"a\":False},\"x\":[]}), ensure_ascii=False))",
+            "json": {
+              "nested": {
+                "a": false,
+                "b": 2
+              },
+              "x": []
+            }
+          }
+        ]
+      },
+      {
+        "name": "可变对象独立",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q25 import resolve_config\nleft = {\"x\": {\"a\":[1]}}\nresult = resolve_config(left,{})\nresult[\"x\"][\"a\"].append(2)\nassert left == {\"x\":{\"a\":[1]}}"
+          }
+        ]
+      }
+    ],
+    "Q26": [
+      {
+        "name": "多个字段无效",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q26 import check_settings\nprint(json.dumps(check_settings({\"backend\":\"cloud\",\"k\":True,\"trace\":False}), ensure_ascii=False))",
+            "json": [
+              "backend",
+              "k"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "允许的模型后端",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q26 import check_settings\nprint(json.dumps([check_settings({\"backend\":b,\"k\":20,\"trace\":False}) for b in (\"replay\",\"ollama\",\"deepseek\",\"qwen\")], ensure_ascii=False))",
+            "json": [
+              [],
+              [],
+              [],
+              []
+            ]
+          }
+        ]
+      }
+    ],
+    "Q27": [
+      {
+        "name": "工具同名标签",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q27 import prepare_call\nprint(json.dumps(prepare_call(\"search\",\"rag\",timeout=2,tool=\"alias\"), ensure_ascii=False))",
+            "json": {
+              "tool": "search",
+              "items": [
+                "rag"
+              ],
+              "timeout": 2,
+              "labels": {
+                "tool": "alias"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "缺少位置名称",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q27 import prepare_call\ntry:\n    prepare_call(tool=\"alias\")\nexcept TypeError:\n    pass\nelse:\n    raise AssertionError(\"expected TypeError\")"
+          }
+        ]
+      }
+    ],
+    "Q28": [
+      {
+        "name": "测试正常运行",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import importlib\nimport unittest\nfrom unittest.mock import patch\nimport q13\nimport q14\n\ndef run():\n    suite = unittest.defaultTestLoader.loadTestsFromModule(importlib.import_module(\"test_search\"))\n    return suite.run(unittest.TestResult())\n\nresult = run()\nassert result.testsRun and result.wasSuccessful()"
+          }
+        ]
+      },
+      {
+        "name": "测试能识别大小写回归",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import importlib\nimport unittest\nfrom unittest.mock import patch\nimport q13\nimport q14\n\ndef run():\n    suite = unittest.defaultTestLoader.loadTestsFromModule(importlib.import_module(\"test_search\"))\n    return suite.run(unittest.TestResult())\n\noriginal = q13.search_terms\ndef changed(text):\n    return [word.upper() for word in original(text)]\nwith patch.object(q13, \"search_terms\", changed):\n    result = run()\nassert result.testsRun and not result.wasSuccessful()"
+          }
+        ]
+      }
+    ],
+    "Q29": [
+      {
+        "name": "保留行号并拒绝布尔值",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q29 import normalize_events\nprint(json.dumps(normalize_events(iter(['{\"id\":\" a \",\"tokens\":0}', '', '{\"id\":\"b\",\"tokens\":true}', '{bad}'])), ensure_ascii=False))",
+            "json": [
+              [
+                {
+                  "id": "a",
+                  "tokens": 0
+                }
+              ],
+              [
+                [
+                  3,
+                  "INVALID_EVENT"
+                ],
+                [
+                  4,
+                  "INVALID_JSON"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "禁止非有限数",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q29 import normalize_events\nprint(json.dumps(normalize_events(['{\"id\":\"x\",\"tokens\":Infinity}']), ensure_ascii=False))",
+            "json": [
+              [],
+              [
+                [
+                  1,
+                  "INVALID_JSON"
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "Q30": [
+      {
+        "name": "跨块 UTF-8",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q30 import decode_transport\nprint(json.dumps(decode_transport(iter([b\"RAG \",b\"\\xe6\\xa3\",b\"\",b\"\\x80\\xe7\\xb4\\xa2\"])), ensure_ascii=False))",
+            "json": "RAG 检索"
+          }
+        ]
+      },
+      {
+        "name": "字符截断",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q30 import decode_transport\ntry:\n    decode_transport([b\"\\xe6\\xa3\"])\nexcept UnicodeDecodeError:\n    pass\nelse:\n    raise AssertionError(\"expected UnicodeDecodeError\")"
+          }
+        ]
+      }
+    ],
+    "Q31": [
+      {
+        "name": "年份 2007",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q31.py",
+            "stdin": "",
+            "stdout": "species,records,measured,mean_mass_g\nAdelie,50,49,3696.43\nChinstrap,26,26,3694.23\nGentoo,34,34,5070.59\n",
+            "args": [
+              "{data}/Q31_palmer_penguins.csv",
+              "2007"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "年份 2008",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q31.py",
+            "stdin": "",
+            "stdout": "species,records,measured,mean_mass_g\nAdelie,50,50,3742.00\nChinstrap,18,18,3800.00\nGentoo,46,46,5019.57\n",
+            "args": [
+              "{data}/Q31_palmer_penguins.csv",
+              "2008"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "年份 2009",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q31.py",
+            "stdin": "",
+            "stdout": "species,records,measured,mean_mass_g\nAdelie,52,52,3664.90\nChinstrap,24,24,3725.00\nGentoo,44,43,5140.70\n",
+            "args": [
+              "{data}/Q31_palmer_penguins.csv",
+              "2009"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "年份 2099",
+        "steps": [
+          {
+            "kind": "script",
+            "target": "q31.py",
+            "stdin": "",
+            "stdout": "species,records,measured,mean_mass_g\n",
+            "args": [
+              "{data}/Q31_palmer_penguins.csv",
+              "2099"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "全组无有效值",
+        "steps": [
+          {
+            "kind": "write",
+            "path": "small.csv",
+            "text": "# Q31 | NA is missing\nspecies,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year\nAdelie,Dream,NA,NA,NA,NA,NA,2007\n"
+          },
+          {
+            "kind": "script",
+            "target": "q31.py",
+            "stdin": "",
+            "stdout": "species,records,measured,mean_mass_g\nAdelie,1,0,NA\n",
+            "args": [
+              "small.csv",
+              "2007"
+            ]
+          }
+        ]
+      }
+    ],
+    "Q32": [
+      {
+        "name": "汇总重复编号",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q32 import summarize_events\nprint(json.dumps(summarize_events([{\"id\":\"a\",\"tokens\":3},{\"id\":\"a\",\"tokens\":0}],[(2,\"INVALID_EVENT\")]), ensure_ascii=False))",
+            "json": {
+              "by_id": [
+                {
+                  "id": "a",
+                  "count": 2,
+                  "tokens": 3
+                }
+              ],
+              "errors": {
+                "INVALID_EVENT": 1
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "空摘要",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q32 import summarize_events\nprint(json.dumps(summarize_events([],[]), ensure_ascii=False))",
+            "json": {
+              "by_id": [],
+              "errors": {}
+            }
+          }
+        ]
+      }
+    ],
+    "Q33": [
+      {
+        "name": "大小写和字节数",
+        "steps": [
+          {
+            "kind": "write",
+            "path": "notes/a.txt",
+            "text": "索引"
+          },
+          {
+            "kind": "write",
+            "path": "notes/x/b.txt",
+            "text": ""
+          },
+          {
+            "kind": "write",
+            "path": "notes/z.TXT",
+            "text": "ignored"
+          },
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q33 import list_documents\nprint(json.dumps(list_documents(\"notes\")))",
+            "json": [
+              [
+                "a.txt",
+                6
+              ],
+              [
+                "x/b.txt",
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "根目录不存在",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q33 import list_documents\ntry:\n    list_documents(\"missing\")\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      },
+      {
+        "name": "平台允许时跳过符号链接",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q33 import list_documents\nfrom pathlib import Path\np = Path(\"docs\")\np.mkdir()\n(p / \"real.txt\").write_text(\"x\")\ntry:\n    (p / \"alias.txt\").symlink_to(\"real.txt\")\nexcept (NotImplementedError, OSError):\n    pass\nelse:\n    assert list_documents(p) == [(\"real.txt\",1)]"
+          }
+        ]
+      }
+    ],
+    "Q34": [
+      {
+        "name": "新增移除和大小变化",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q34 import diff_manifests\nprint(json.dumps(diff_manifests([(\"a\",1),(\"b\",2)],[(\"b\",0),(\"c\",3)]), ensure_ascii=False))",
+            "json": {
+              "added": [
+                "c"
+              ],
+              "removed": [
+                "a"
+              ],
+              "size_changed": [
+                [
+                  "b",
+                  2,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "相同清单",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q34 import diff_manifests\nprint(json.dumps(diff_manifests([(\"a\",0)],[(\"a\",0)]), ensure_ascii=False))",
+            "json": {
+              "added": [],
+              "removed": [],
+              "size_changed": []
+            }
+          }
+        ]
+      }
+    ],
+    "Q35": [
+      {
+        "name": "转换至 UTC 日",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q35 import count_by_utc_day\nprint(json.dumps(count_by_utc_day([\"2025-03-02T01:00:00+08:00\",\"2025-03-01T17:00:00Z\",\"2025-03-01T23:30:00-02:00\"]), ensure_ascii=False))",
+            "json": [
+              [
+                "2025-03-01",
+                2
+              ],
+              [
+                "2025-03-02",
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "非法日期",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q35 import count_by_utc_day\ntry:\n    count_by_utc_day([\"2025-02-29T09:00:00Z\"])\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      },
+      {
+        "name": "UTC 年份下界",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q35 import count_by_utc_day\ntry:\n    count_by_utc_day([\"0001-01-01T00:00:00+01:00\"])\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      }
+    ],
+    "Q36": [
+      {
+        "name": "覆盖优先顺序",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q36 import load_runner_settings\nprint(json.dumps(load_runner_settings(\"[runner]\\nk=5\\ntrace=true\\n\",{\"k\":2}), ensure_ascii=False))",
+            "json": {
+              "backend": "replay",
+              "k": 2,
+              "trace": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "runner 不是表",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q36 import load_runner_settings\ntry:\n    load_runner_settings(\"runner = 1\",{})\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      }
+    ],
+    "Q37": [
+      {
+        "name": "固定字节和摘要",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import hashlib\nfrom pathlib import Path\nfrom q37 import save_snapshot\nexpected = b'[{\"id\":\"b\",\"title\":\"RAG\"}]\\n'\nassert save_snapshot(\"out.json\",[{\"title\":\"RAG\",\"id\":\"b\"}]) == hashlib.sha256(expected).hexdigest()\nassert Path(\"out.json\").read_bytes() == expected"
+          }
+        ]
+      },
+      {
+        "name": "写入失败保留旧文件",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from pathlib import Path\nfrom unittest.mock import patch\np = Path(\"out.json\")\np.write_bytes(b\"old\")\nwith patch(\"os.replace\",side_effect=OSError(\"fixture\")):\n    from q37 import save_snapshot\n    try:\n        save_snapshot(p,[{\"id\":\"a\",\"title\":\"x\"}])\n    except OSError:\n        pass\n    else:\n        raise AssertionError(\"replace did not fail\")\nassert p.read_bytes() == b\"old\" and list(Path(\".\").iterdir()) == [p]"
+          }
+        ]
+      }
+    ],
+    "Q38": [
+      {
+        "name": "有效空记录",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q38 import load_snapshot_bytes\nprint(json.dumps(load_snapshot_bytes(b\"[]\\n\",\"37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570\"), ensure_ascii=False))",
+            "json": []
+          }
+        ]
+      },
+      {
+        "name": "摘要不匹配",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q38 import load_snapshot_bytes\ntry:\n    load_snapshot_bytes(b\"[]\",\"0\"*64)\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      },
+      {
+        "name": "摘要正确但记录形状无效",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q38 import load_snapshot_bytes\nfrom hashlib import sha256\nraw = b\"[{}]\"\ntry:\n    load_snapshot_bytes(raw,sha256(raw).hexdigest())\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"invalid record accepted\")"
+          }
+        ]
+      }
+    ],
+    "Q39": [
+      {
+        "name": "覆盖和新增",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import sqlite3\nfrom q39 import update_index\ndb=sqlite3.connect(\":memory:\")\ndb.execute(\"create table documents(id text primary key,title text not null)\")\ndb.execute(\"insert into documents values (?,?)\",(\"a\",\"old\"))\ndb.commit()\nassert update_index(db,[(\"b\",\"one\"),(\"a\",\"new\"),(\"b\",\"two\")]) == [(\"a\",\"new\"),(\"b\",\"two\")]\nassert not db.in_transaction"
+          }
+        ]
+      },
+      {
+        "name": "输入失败整批回滚",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import sqlite3\nfrom q39 import update_index\ndb=sqlite3.connect(\":memory:\")\ndb.execute(\"create table documents(id text primary key,title text not null)\")\ndb.execute(\"insert into documents values (?,?)\",(\"a\",\"old\"))\ndb.commit()\ntry:\n    update_index(db,[(\"a\",\"changed\"),(\"\",\"wrong\")])\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"invalid row accepted\")\nassert db.execute(\"select id,title from documents\").fetchall()==[(\"a\",\"old\")]"
+          }
+        ]
+      }
+    ],
+    "Q40": [
+      {
+        "name": "迟延读取与尾批",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q40 import batched\nused = []\ndef source():\n    for x in [1,2,3]:\n        used.append(x)\n        yield x\nbatch = batched(source(),2)\nassert not used\nassert next(batch)==(1,2) and used == [1,2]\nassert list(batch)==[(3,)]"
+          }
+        ]
+      },
+      {
+        "name": "创建时拒绝无效批大小",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q40 import batched\ntry:\n    batched(iter([1]),0)\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      }
+    ],
+    "Q41": [
+      {
+        "name": "交错排名",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q41 import merge_hits\nprint(json.dumps(list(merge_hits(iter([(9,\"d1\"),(4,\"d3\")]),iter([(7,\"d2\"),(4,\"d2\")]))), ensure_ascii=False))",
+            "json": [
+              [
+                9,
+                "d1"
+              ],
+              [
+                7,
+                "d2"
+              ],
+              [
+                4,
+                "d2"
+              ],
+              [
+                4,
+                "d3"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "保留相同项",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q41 import merge_hits\nprint(json.dumps(list(merge_hits([(3,\"a\")],[(3,\"a\")])), ensure_ascii=False))",
+            "json": [
+              [
+                3,
+                "a"
+              ],
+              [
+                3,
+                "a"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "Q42": [
+      {
+        "name": "相等与字典索引",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q42 import ChunkRef\na, b = ChunkRef(\"guide\",2,5), ChunkRef(\"guide\",2,5)\nassert a == b and {a:\"rag\"}[b]==\"rag\"\nassert len(a)==3 and str(a)==\"guide[2:5]\""
+          }
+        ]
+      },
+      {
+        "name": "拒绝布尔下标",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q42 import ChunkRef\ntry:\n    ChunkRef(\"guide\",False,3)\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      }
+    ],
+    "Q43": [
+      {
+        "name": "保持片段映射",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q42 import ChunkRef\nfrom q43 import Chunk\nitem=Chunk(ChunkRef(\"guide\",2,5),\"abcdef\")\nassert item.to_record()=={\"id\":\"guide\",\"start\":2,\"stop\":5,\"text\":\"cde\"}\nrecord=item.to_record()\nrecord[\"text\"]=\"changed\"\nassert item.text==\"cde\" and item.to_record()[\"text\"]==\"cde\""
+          }
+        ]
+      },
+      {
+        "name": "拒绝越界引用",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q42 import ChunkRef\nfrom q43 import Chunk\ntry:\n    Chunk(ChunkRef(\"a\",0,2),\"x\")\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"out-of-bounds reference accepted\")"
+          }
+        ]
+      }
+    ],
+    "Q44": [
+      {
+        "name": "一次查询与格式",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q44 import build_context\nclass Fake:\n    def search(self,query,*,limit):\n        assert query==\"索引\" and limit==1\n        return iter([(\"d2\",\"建立索引\"),(\"d3\",\"refresh\")])\nassert build_context(\" 索引 \",retriever=Fake(),k=1)==[\"[d2] 建立索引\"]"
+          }
+        ]
+      },
+      {
+        "name": "空查询跳过检索",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q44 import build_context\nassert build_context(\" \",retriever=object()) == []"
+          }
+        ]
+      }
+    ],
+    "Q45": [
+      {
+        "name": "接收工具请求",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q45 import parse_action\nprint(json.dumps(parse_action('{\"type\":\"call\",\"name\":\"sum_units\",\"arguments\":{\"a\":2}}'), ensure_ascii=False))",
+            "json": {
+              "type": "call",
+              "name": "sum_units",
+              "arguments": {
+                "a": 2
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "非法动作",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q45 import parse_action\ntry:\n    parse_action('{\"type\":\"final\",\"text\":42}')\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected ValueError\")"
+          }
+        ]
+      }
+    ],
+    "Q46": [
+      {
+        "name": "嵌套恢复",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q46 import temporary_settings\nconfig={\"k\":3,\"note\":None}\nwith temporary_settings(config,{\"k\":1,\"trace\":True}):\n    with temporary_settings(config,{\"k\":2}):\n        assert config[\"k\"]==2\n    assert config[\"k\"]==1\nassert config=={\"k\":3,\"note\":None}"
+          }
+        ]
+      },
+      {
+        "name": "异常时恢复",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q46 import temporary_settings\nd={\"x\":None}\ntry:\n    with temporary_settings(d,{\"x\":2,\"y\":1}):\n        raise RuntimeError(\"fixture\")\nexcept RuntimeError:\n    pass\nelse:\n    raise AssertionError(\"error was swallowed\")\nassert d=={\"x\":None}"
+          }
+        ]
+      }
+    ],
+    "Q47": [
+      {
+        "name": "参数绑定与缓存 None",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import inspect\nfrom q47 import cache_query\ncalls=[]\ndef fetch(q,k=2):\n    calls.append((q,k))\ncached=cache_query(fetch)\nassert cached(\"a\") is None and cached(q=\"a\",k=2) is None\nassert calls==[(\"a\",2)] and cached.__name__==\"fetch\" and inspect.signature(cached)==inspect.signature(fetch)"
+          }
+        ]
+      },
+      {
+        "name": "异常不缓存",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q47 import cache_query\ncalls=[]\ndef fetch(q):\n    calls.append(q)\n    raise ValueError(q)\nf=cache_query(fetch)\nfor _ in range(2):\n    try:\n        f(\"a\")\n    except ValueError:\n        pass\nassert calls==[\"a\",\"a\"]"
+          }
+        ]
+      }
+    ],
+    "Q48": [
+      {
+        "name": "两次退避后成功",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q48 import run_with_retry\ncalls=[]\ndelays=[]\ndef op():\n    calls.append(None)\n    if len(calls)<3:\n        raise TimeoutError()\n    return False\nassert run_with_retry(op,attempts=4,delay=0.5,wait=delays.append) is False\nassert delays==[0.5,1.0]"
+          }
+        ]
+      },
+      {
+        "name": "最后失败不等待",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from q48 import run_with_retry\ndelays=[]\ndef op():\n    raise TimeoutError()\ntry:\n    run_with_retry(op,attempts=2,delay=1,wait=delays.append)\nexcept TimeoutError:\n    pass\nelse:\n    raise AssertionError(\"attempt count ignored\")\nassert delays==[1]"
+          }
+        ]
+      }
+    ],
+    "Q49": [
+      {
+        "name": "服务器等待超过预算",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q49 import plan_retry\nprint(json.dumps(plan_retry(429,1,\" 3 \",2), ensure_ascii=False))",
+            "json": null
+          }
+        ]
+      },
+      {
+        "name": "不合规响应头采用退避",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q49 import plan_retry\nprint(json.dumps([plan_retry(503,2,\"later\",4),plan_retry(401,1,None,4)], ensure_ascii=False))",
+            "json": [
+              1,
+              null
+            ]
+          }
+        ]
+      }
+    ],
+    "Q50": [
+      {
+        "name": "按输入顺序和异常返回",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import asyncio\nfrom q50 import fetch_all\nasync def fetch(key):\n    if key==\"b\":\n        raise TimeoutError()\n    return None\nassert asyncio.run(fetch_all([\"a\",\"b\",\"a\"],fetch,limit=2))==[(\"a\",\"OK\",None),(\"b\",\"ERROR\",\"TimeoutError\"),(\"a\",\"OK\",None)]"
+          }
+        ]
+      },
+      {
+        "name": "取消清理和停止排队",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import asyncio\nfrom q50 import fetch_all\nasync def test():\n    started=asyncio.Event()\n    calls=[]\n    clean=[]\n    async def fetch(key):\n        calls.append(key)\n        started.set()\n        try:\n            await asyncio.Future()\n        finally:\n            clean.append(key)\n    task=asyncio.create_task(fetch_all([\"a\",\"b\"],fetch,limit=1))\n    await started.wait()\n    task.cancel()\n    try:\n        await task\n    except asyncio.CancelledError:\n        pass\n    else:\n        raise AssertionError(\"cancellation swallowed\")\n    assert calls==clean==[\"a\"]\nasyncio.run(test())"
+          }
+        ]
+      }
+    ],
+    "Q51": [
+      {
+        "name": "注入可控超时",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import asyncio\nfrom contextlib import asynccontextmanager\nfrom q51 import fetch_with_deadline\nstarts=[]\n@asynccontextmanager\nasync def fake_scope(seconds):\n    starts.append(seconds)\n    if len(starts)==1:\n        raise TimeoutError()\n    yield\nasync def fetch(key):\n    return 7\nassert asyncio.run(fetch_with_deadline([\"slow\",\"fast\"],fetch,limit=1,timeout=1,timeout_scope=fake_scope))==[(\"slow\",\"TIMEOUT\",None),(\"fast\",\"OK\",7)]"
+          }
+        ]
+      },
+      {
+        "name": "异常和空结果",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import asyncio\nfrom q51 import fetch_with_deadline\nasync def fetch(key):\n    if key==\"bad\":\n        raise ValueError()\n    return None\nassert asyncio.run(fetch_with_deadline([\"bad\",\"a\"],fetch,limit=2,timeout=1))==[(\"bad\",\"ERROR\",\"ValueError\"),(\"a\",\"OK\",None)]"
+          }
+        ]
+      }
+    ],
+    "Q52": [
+      {
+        "name": "HTTP 和超时",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q52 import classify_http\nprint(json.dumps([classify_http(429),classify_http(None,transport_error=\"timeout\"),classify_http(200,valid_body=False),classify_http(200)], ensure_ascii=False))",
+            "json": [
+              "UNAVAILABLE",
+              "TIMEOUT",
+              "INVALID_RESPONSE",
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "name": "未知传输错误优先",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom q52 import classify_http\nprint(json.dumps([classify_http(503,transport_error=\"surprise\"),classify_http(401),classify_http(504),classify_http(404)], ensure_ascii=False))",
+            "json": [
+              "INVALID_RESPONSE",
+              "AUTH_FAILED",
+              "UNAVAILABLE",
+              "INVALID_RESPONSE"
+            ]
+          }
+        ]
+      }
+    ],
+    "Q53": [
+      {
+        "name": "导入、重复导入和表结构",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "import",
+              "{data}/Q53_catalog.txt",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": {
+              "imported": 3
+            }
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "import",
+              "{data}/Q53_catalog.txt",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": {
+              "imported": 3
+            }
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "find",
+              "索引",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": [
+              {
+                "id": "d01",
+                "title": "重建索引"
+              },
+              {
+                "id": "d03",
+                "title": "检索排序"
+              }
+            ]
+          },
+          {
+            "kind": "probe",
+            "target": "import sqlite3\nwith sqlite3.connect(\"data/catalog.sqlite3\") as db:\n    assert [(n,t,r,k) for _,n,t,r,_,k in db.execute(\"pragma table_info(documents)\")]==[(\"id\",\"TEXT\",1,1),(\"title\",\"TEXT\",1,0),(\"text\",\"TEXT\",1,0)]\n    assert db.execute(\"select text from documents where id=?\",(\"d02\",)).fetchone()==(\"导入说明包含 A|B 两种模式。\",)"
+          }
+        ]
+      },
+      {
+        "name": "错误在第二条后回滚",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "import",
+              "{data}/Q53_catalog.txt",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": {
+              "imported": 3
+            }
+          },
+          {
+            "kind": "write",
+            "path": "bad.txt",
+            "text": "d01|变更|替换旧标题\nd98|missing|\n"
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "import",
+              "bad.txt",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "code": 1,
+            "stderr": "INVALID_ROW 2\n"
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "find",
+              "索引",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": [
+              {
+                "id": "d01",
+                "title": "重建索引"
+              },
+              {
+                "id": "d03",
+                "title": "检索排序"
+              }
+            ]
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "find",
+              "变更",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": []
+          }
+        ]
+      },
+      {
+        "name": "缺库不得创建",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "find",
+              "any",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "code": 1,
+            "stderr": "INVALID_INPUT\n"
+          },
+          {
+            "kind": "file",
+            "path": "data/catalog.sqlite3",
+            "missing": true
+          }
+        ]
+      },
+      {
+        "name": "Unicode 匹配和百分号按字面查询",
+        "steps": [
+          {
+            "kind": "write",
+            "path": "in.txt",
+            "text": "d1|Straße|Discount 20%\nd2|other|100\n"
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "import",
+              "in.txt",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": {
+              "imported": 2
+            }
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "find",
+              "STRASSE",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": [
+              {
+                "id": "d1",
+                "title": "Straße"
+              }
+            ]
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "find",
+              "%",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": [
+              {
+                "id": "d1",
+                "title": "Straße"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Q54": [
+      {
+        "name": "快照可复现",
+        "steps": [
+          {
+            "kind": "write",
+            "path": "in.txt",
+            "text": "d1|Index|rebuild index\n"
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "import",
+              "in.txt",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": {
+              "imported": 1
+            }
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "export",
+              "--out",
+              "exports/out.json",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": {
+              "exported": 1,
+              "changed": true
+            }
+          },
+          {
+            "kind": "file",
+            "path": "exports/out.json",
+            "text": "{\"documents\":[{\"id\":\"d1\",\"text\":\"Index\\nrebuild index\"}],\"evaluation\":[]}\n"
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "export",
+              "--out",
+              "exports/out.json",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": {
+              "exported": 1,
+              "changed": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "缺库报错",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "export",
+              "--out",
+              "exports/out.json",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "code": 1,
+            "stderr": "INVALID_INPUT\n"
+          },
+          {
+            "kind": "file",
+            "path": "exports/out.json",
+            "missing": true
+          }
+        ]
+      },
+      {
+        "name": "下游无效编号",
+        "steps": [
+          {
+            "kind": "write",
+            "path": "in.txt",
+            "text": "1|Index|rebuild index\n"
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "import",
+              "in.txt",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "json": {
+              "imported": 1
+            }
+          },
+          {
+            "kind": "module",
+            "target": "catalog",
+            "args": [
+              "export",
+              "--out",
+              "exports/out.json",
+              "--db",
+              "data/catalog.sqlite3"
+            ],
+            "code": 1,
+            "stderr": "INVALID_INPUT\n"
+          },
+          {
+            "kind": "file",
+            "path": "exports/out.json",
+            "missing": true
+          }
+        ]
+      }
+    ],
+    "Q55": [
+      {
+        "name": "确定性检索和回答",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "local_rag",
+            "args": [
+              "search",
+              "search index rebuild",
+              "--k",
+              "2",
+              "--dataset",
+              "{data}/Q55_rag.json"
+            ],
+            "json": [
+              {
+                "id": "d03",
+                "score": 3
+              },
+              {
+                "id": "d04",
+                "score": 2
+              }
+            ]
+          },
+          {
+            "kind": "module",
+            "target": "local_rag",
+            "args": [
+              "ask",
+              "search index rebuild",
+              "--k",
+              "2",
+              "--dataset",
+              "{data}/Q55_rag.json"
+            ],
+            "json": {
+              "answer": "search index rebuild command",
+              "citations": [
+                "d03"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "无正分",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "local_rag",
+            "args": [
+              "ask",
+              "no matching vocabulary",
+              "--k",
+              "2",
+              "--dataset",
+              "{data}/Q55_rag.json"
+            ],
+            "json": {
+              "answer": null,
+              "citations": []
+            }
+          }
+        ]
+      },
+      {
+        "name": "逐查询输出和难负例",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "local_rag",
+            "args": [
+              "evaluate",
+              "--k",
+              "1",
+              "--details",
+              "--dataset",
+              "{data}/Q55_rag.json"
+            ],
+            "json": {
+              "recall_at_k": 0.7778,
+              "empty_accuracy": 0.6667,
+              "citation_precision": 0.8,
+              "queries": [
+                {
+                  "query": "RESET password!",
+                  "retrieved_ids": [
+                    "d01"
+                  ],
+                  "relevant_ids": [
+                    "d01"
+                  ],
+                  "citations": [
+                    "d01"
+                  ],
+                  "citation_precision": 1
+                },
+                {
+                  "query": "account portal",
+                  "retrieved_ids": [
+                    "d01"
+                  ],
+                  "relevant_ids": [
+                    "d01",
+                    "d02"
+                  ],
+                  "citations": [
+                    "d01"
+                  ],
+                  "citation_precision": 1
+                },
+                {
+                  "query": "index rebuild",
+                  "retrieved_ids": [
+                    "d03"
+                  ],
+                  "relevant_ids": [
+                    "d03"
+                  ],
+                  "citations": [
+                    "d03"
+                  ],
+                  "citation_precision": 1
+                },
+                {
+                  "query": "refresh schedule",
+                  "retrieved_ids": [
+                    "d04"
+                  ],
+                  "relevant_ids": [
+                    "d04"
+                  ],
+                  "citations": [
+                    "d04"
+                  ],
+                  "citation_precision": 1
+                },
+                {
+                  "query": "tool timeout",
+                  "retrieved_ids": [
+                    "d05"
+                  ],
+                  "relevant_ids": [
+                    "d05"
+                  ],
+                  "citations": [
+                    "d05"
+                  ],
+                  "citation_precision": 1
+                },
+                {
+                  "query": "permission scope",
+                  "retrieved_ids": [
+                    "d06"
+                  ],
+                  "relevant_ids": [
+                    "d06"
+                  ],
+                  "citations": [
+                    "d06"
+                  ],
+                  "citation_precision": 1
+                },
+                {
+                  "query": "export csv",
+                  "retrieved_ids": [
+                    "d07"
+                  ],
+                  "relevant_ids": [
+                    "d07"
+                  ],
+                  "citations": [
+                    "d07"
+                  ],
+                  "citation_precision": 1
+                },
+                {
+                  "query": "tool",
+                  "retrieved_ids": [
+                    "d05"
+                  ],
+                  "relevant_ids": [
+                    "d05",
+                    "d06"
+                  ],
+                  "citations": [
+                    "d05"
+                  ],
+                  "citation_precision": 1
+                },
+                {
+                  "query": "weather radar",
+                  "retrieved_ids": [],
+                  "relevant_ids": [],
+                  "citations": [],
+                  "citation_precision": null
+                },
+                {
+                  "query": "!!!",
+                  "retrieved_ids": [],
+                  "relevant_ids": [],
+                  "citations": [],
+                  "citation_precision": null
+                },
+                {
+                  "query": "index refresh",
+                  "retrieved_ids": [
+                    "d00"
+                  ],
+                  "relevant_ids": [
+                    "d04"
+                  ],
+                  "citations": [
+                    "d00"
+                  ],
+                  "citation_precision": 0
+                },
+                {
+                  "query": "search radar",
+                  "retrieved_ids": [
+                    "d03"
+                  ],
+                  "relevant_ids": [],
+                  "citations": [
+                    "d03"
+                  ],
+                  "citation_precision": 0
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "Q56": [
+      {
+        "name": "真实策略对比",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "local_rag",
+            "args": [
+              "compare",
+              "--k",
+              "1",
+              "--dataset",
+              "{data}/Q55_rag.json"
+            ],
+            "json": {
+              "improved": 1,
+              "regressed": 0,
+              "changes": [
+                {
+                  "id": "q0011",
+                  "before": 0,
+                  "after": 1
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "截断和缺失结果",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from local_rag import compare_rankings\nactual=compare_rankings({\"a\":[\"d1\"],\"b\":[\"d2\"]},{\"a\":[\"d1\"]},{\"b\":[\"d9\",\"d2\"]},1)\nassert actual=={\"improved\":0,\"regressed\":1,\"changes\":[{\"id\":\"a\",\"before\":1,\"after\":0}]}"
+          }
+        ]
+      }
+    ],
+    "Q57": [
+      {
+        "name": "未知工具后恢复",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "run",
+              "--dataset",
+              "{data}/Q57_agent.json",
+              "--case",
+              "recover",
+              "--max-steps",
+              "4"
+            ],
+            "json": {
+              "status": "ok",
+              "answer": "每日备份一次。",
+              "trace": [
+                {
+                  "tool": "calendar",
+                  "result": {
+                    "error": "UNKNOWN_TOOL"
+                  }
+                },
+                {
+                  "tool": "lookup_policy",
+                  "result": {
+                    "value": "每日备份一次。"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "查询工具",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "run",
+              "--dataset",
+              "{data}/Q57_agent.json",
+              "--case",
+              "lookup",
+              "--max-steps",
+              "4"
+            ],
+            "json": {
+              "status": "ok",
+              "answer": "在账户门户中重置密码。",
+              "trace": [
+                {
+                  "tool": "lookup_policy",
+                  "result": {
+                    "value": "在账户门户中重置密码。"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "参数错误后继续",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "run",
+              "--dataset",
+              "{data}/Q57_agent.json",
+              "--case",
+              "bad_args",
+              "--max-steps",
+              "4"
+            ],
+            "json": {
+              "status": "ok",
+              "answer": "共 15 个单位。",
+              "trace": [
+                {
+                  "tool": "sum_units",
+                  "result": {
+                    "error": "BAD_ARGS"
+                  }
+                },
+                {
+                  "tool": "sum_units",
+                  "result": {
+                    "value": 15
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "回放耗尽",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "run",
+              "--dataset",
+              "{data}/Q57_agent.json",
+              "--case",
+              "short",
+              "--max-steps",
+              "4"
+            ],
+            "code": 1,
+            "stderr": "REPLAY_EXHAUSTED\n"
+          }
+        ]
+      },
+      {
+        "name": "非法动作",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "run",
+              "--dataset",
+              "{data}/Q57_agent.json",
+              "--case",
+              "invalid_action",
+              "--max-steps",
+              "4"
+            ],
+            "code": 1,
+            "stderr": "INVALID_RESPONSE\n"
+          }
+        ]
+      },
+      {
+        "name": "步数上限",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "run",
+              "--dataset",
+              "{data}/Q57_agent.json",
+              "--case",
+              "recover",
+              "--max-steps",
+              "1"
+            ],
+            "code": 1,
+            "stderr": "STEP_LIMIT\n"
+          }
+        ]
+      },
+      {
+        "name": "负数与空主题",
+        "steps": [
+          {
+            "kind": "write",
+            "path": "input.json",
+            "text": "{\"policies\":{\"backup\":\"one\"},\"cases\":{\"arg\":{\"question\":\"check\",\"turns\":[{\"type\":\"call\",\"name\":\"sum_units\",\"arguments\":{\"a\":-1,\"b\":3}},{\"type\":\"call\",\"name\":\"lookup_policy\",\"arguments\":{\"topic\":\"  \"}},{\"type\":\"final\",\"text\":\"done\"}]}}}"
+          },
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "run",
+              "--dataset",
+              "input.json",
+              "--case",
+              "arg",
+              "--max-steps",
+              "3"
+            ],
+            "json": {
+              "status": "ok",
+              "answer": "done",
+              "trace": [
+                {
+                  "tool": "sum_units",
+                  "result": {
+                    "error": "BAD_ARGS"
+                  }
+                },
+                {
+                  "tool": "lookup_policy",
+                  "result": {
+                    "error": "BAD_ARGS"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "Q58": [
+      {
+        "name": "暂停、独立恢复及再次恢复",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "run",
+              "--dataset",
+              "{data}/Q57_agent.json",
+              "--case",
+              "recover",
+              "--max-steps",
+              "4",
+              "--pause-after",
+              "1",
+              "--state",
+              "build/state.json"
+            ],
+            "json": {
+              "status": "paused",
+              "answer": null,
+              "trace": [
+                {
+                  "tool": "calendar",
+                  "result": {
+                    "error": "UNKNOWN_TOOL"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "probe",
+            "target": "from pathlib import Path\nimport json\nstate=json.loads(Path(\"build/state.json\").read_text(encoding=\"utf-8\"))\nassert state[\"version\"]==1 and state[\"status\"]==\"paused\" and state[\"steps\"]==1 and state[\"max_steps\"]==4\nassert state[\"result\"] is None and len(state[\"turns\"])==2 and state[\"policies\"][\"backup\"]==\"每日备份一次。\"\nassert state[\"trace\"]==[{\"tool\":\"calendar\",\"result\":{\"error\":\"UNKNOWN_TOOL\"}}]"
+          },
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "resume",
+              "--state",
+              "build/state.json"
+            ],
+            "json": {
+              "status": "ok",
+              "answer": "每日备份一次。",
+              "trace": [
+                {
+                  "tool": "calendar",
+                  "result": {
+                    "error": "UNKNOWN_TOOL"
+                  }
+                },
+                {
+                  "tool": "lookup_policy",
+                  "result": {
+                    "value": "每日备份一次。"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "resume",
+              "--state",
+              "build/state.json"
+            ],
+            "json": {
+              "status": "ok",
+              "answer": "每日备份一次。",
+              "trace": [
+                {
+                  "tool": "calendar",
+                  "result": {
+                    "error": "UNKNOWN_TOOL"
+                  }
+                },
+                {
+                  "tool": "lookup_policy",
+                  "result": {
+                    "value": "每日备份一次。"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "损坏状态",
+        "steps": [
+          {
+            "kind": "write",
+            "path": "build/state.json",
+            "text": "{"
+          },
+          {
+            "kind": "module",
+            "target": "tool_agent",
+            "args": [
+              "resume",
+              "--state",
+              "build/state.json"
+            ],
+            "code": 1,
+            "stderr": "INVALID_STATE\n"
+          }
+        ]
+      },
+      {
+        "name": "同目录替换失败保留旧状态",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from pathlib import Path\nfrom unittest.mock import patch\ntarget=Path(\"state.json\")\ntarget.write_bytes(b\"previous\")\nwith patch(\"os.replace\",side_effect=OSError(\"fixture\")):\n    from tool_agent import load_case, run_replay\n    case=load_case(data/\"Q57_agent.json\",\"recover\")\n    try:\n        run_replay(case,max_steps=4,pause_after=1,state_path=target)\n    except ValueError as exc:\n        assert str(exc)==\"IO_ERROR\"\n    else:\n        raise AssertionError(\"replace succeeded during simulated failure\")\nassert target.read_bytes()==b\"previous\" and list(Path(\".\").iterdir())==[target]"
+          }
+        ]
+      }
+    ],
+    "Q59": [
+      {
+        "name": "离线空答案",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "assistant_cli",
+            "args": [
+              "ask",
+              "no matching vocabulary",
+              "--k",
+              "2",
+              "--dataset",
+              "{data}/Q55_rag.json"
+            ],
+            "json": {
+              "answer": null,
+              "citations": []
+            }
+          }
+        ]
+      },
+      {
+        "name": "ollama 问答及两轮工具请求",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom local_rag import load_dataset\nfrom tool_agent import load_case\nfrom assistant_cli import agent, ask\nfrom public_fixtures import FakeClock, ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\ndocuments=load_dataset(data/\"Q55_rag.json\")[\"documents\"]\n\nbackend=\"ollama\"\nspec=fixture[\"backends\"][backend]\nclock=FakeClock()\ntransport=ScriptedTransport([spec[\"ask\"]])\nassert ask(documents,fixture[\"query\"],k=2,backend=backend,transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)==fixture[\"answer\"]\ntransport.assert_finished()\ntransport=ScriptedTransport(spec[\"agent_steps\"])\ncase=load_case(data/\"Q57_agent.json\",fixture[\"case_id\"])\nassert agent(case,max_steps=4,backend=backend,transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)==fixture[\"agent_result\"]\ntransport.assert_finished()"
+          }
+        ]
+      },
+      {
+        "name": "deepseek 问答及两轮工具请求",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom local_rag import load_dataset\nfrom tool_agent import load_case\nfrom assistant_cli import agent, ask\nfrom public_fixtures import FakeClock, ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\ndocuments=load_dataset(data/\"Q55_rag.json\")[\"documents\"]\n\nbackend=\"deepseek\"\nspec=fixture[\"backends\"][backend]\nclock=FakeClock()\ntransport=ScriptedTransport([spec[\"ask\"]])\nassert ask(documents,fixture[\"query\"],k=2,backend=backend,transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)==fixture[\"answer\"]\ntransport.assert_finished()\ntransport=ScriptedTransport(spec[\"agent_steps\"])\ncase=load_case(data/\"Q57_agent.json\",fixture[\"case_id\"])\nassert agent(case,max_steps=4,backend=backend,transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)==fixture[\"agent_result\"]\ntransport.assert_finished()"
+          }
+        ]
+      },
+      {
+        "name": "qwen 问答及两轮工具请求",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom local_rag import load_dataset\nfrom tool_agent import load_case\nfrom assistant_cli import agent, ask\nfrom public_fixtures import FakeClock, ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\ndocuments=load_dataset(data/\"Q55_rag.json\")[\"documents\"]\n\nbackend=\"qwen\"\nspec=fixture[\"backends\"][backend]\nclock=FakeClock()\ntransport=ScriptedTransport([spec[\"ask\"]])\nassert ask(documents,fixture[\"query\"],k=2,backend=backend,transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)==fixture[\"answer\"]\ntransport.assert_finished()\ntransport=ScriptedTransport(spec[\"agent_steps\"])\ncase=load_case(data/\"Q57_agent.json\",fixture[\"case_id\"])\nassert agent(case,max_steps=4,backend=backend,transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)==fixture[\"agent_result\"]\ntransport.assert_finished()"
+          }
+        ]
+      },
+      {
+        "name": "无候选时不尝试网络和鉴权",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom local_rag import load_dataset\nfrom tool_agent import load_case\nfrom assistant_cli import agent, ask\nfrom public_fixtures import FakeClock, ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\ndocuments=load_dataset(data/\"Q55_rag.json\")[\"documents\"]\n\ntransport=ScriptedTransport([])\nassert ask(documents,\"no matching vocabulary\",k=2,backend=\"deepseek\",transport=transport,env={})=={\"answer\":None,\"citations\":[]}\ntransport.assert_finished()"
+          }
+        ]
+      },
+      {
+        "name": "所有 HTTP 错误映射和重试耗尽",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom local_rag import load_dataset\nfrom tool_agent import load_case\nfrom assistant_cli import agent, ask\nfrom public_fixtures import FakeClock, ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\ndocuments=load_dataset(data/\"Q55_rag.json\")[\"documents\"]\n\nspec=fixture[\"backends\"][\"deepseek\"]\nfor row in fixture[\"errors\"]:\n    clock=FakeClock()\n    item={\"request\":spec[\"ask\"][\"request\"],\"response\":{\"status\":row[\"status\"],\"headers\":{},\"body\":row[\"body\"]}}\n    retry=row[\"status\"] in (429,503)\n    transport=ScriptedTransport([item]*(3 if retry else 1))\n    try:\n        ask(documents,fixture[\"query\"],k=2,backend=\"deepseek\",transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)\n    except ValueError as exc:\n        assert str(exc)==row[\"code\"], row\n    else:\n        raise AssertionError(\"failed response accepted\")\n    assert clock.delays==([0.5,1.0] if retry else [])\n    transport.assert_finished()"
+          }
+        ]
+      },
+      {
+        "name": "429 后成功使用同一请求",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom local_rag import load_dataset\nfrom tool_agent import load_case\nfrom assistant_cli import agent, ask\nfrom public_fixtures import FakeClock, ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\ndocuments=load_dataset(data/\"Q55_rag.json\")[\"documents\"]\n\nspec=fixture[\"backends\"][\"qwen\"]\nclock=FakeClock()\nitem={\"request\":spec[\"ask\"][\"request\"],\"response\":{\"status\":429,\"headers\":{\"Retry-After\":\"1\"},\"body\":\"retry\"}}\ntransport=ScriptedTransport([item,spec[\"ask\"]])\nassert ask(documents,fixture[\"query\"],k=2,backend=\"qwen\",transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)==fixture[\"answer\"]\nassert clock.delays==[1] and transport.timeouts==[30,29]\ntransport.assert_finished()"
+          }
+        ]
+      },
+      {
+        "name": "带合法引用的编造内容也拒绝",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import json\nfrom local_rag import load_dataset\nfrom tool_agent import load_case\nfrom assistant_cli import agent, ask\nfrom public_fixtures import FakeClock, ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\ndocuments=load_dataset(data/\"Q55_rag.json\")[\"documents\"]\n\nfrom copy import deepcopy\nspec=fixture[\"backends\"][\"ollama\"]\nbad=deepcopy(spec[\"ask\"])\nbad[\"response\"][\"body\"][\"message\"][\"content\"]='{\"answer\":\"made up [doc:d03]\",\"citations\":[\"d03\"]}'\ntransport=ScriptedTransport([bad])\ntry:\n    ask(documents,fixture[\"query\"],k=2,backend=\"ollama\",transport=transport,env={})\nexcept ValueError as exc:\n    assert str(exc)==\"INVALID_RESPONSE\"\nelse:\n    raise AssertionError(\"ungrounded answer accepted\")\ntransport.assert_finished()"
+          }
+        ]
+      },
+      {
+        "name": "并发入口逐项保序",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "import asyncio\nfrom assistant_cli import ask_many\nasync def ask_one(query):\n    if query==\"bad\":\n        raise ValueError(\"fixture\")\n    return query.upper()\nassert asyncio.run(ask_many([\"x\",\"bad\",\"x\"],ask_one,limit=2,timeout=1))==[(\"x\",\"OK\",\"X\"),(\"bad\",\"ERROR\",\"ValueError\"),(\"x\",\"OK\",\"X\")]"
+          }
+        ]
+      },
+      {
+        "name": "证据切片和跳过过大候选",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from copy import deepcopy\nimport json\nfrom assistant_cli import ask\nfrom public_fixtures import ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\ndocs=[\n    {\"id\":\"d01\",\"text\":\"x \"*80+\"search index\"+\" a\"*25},\n    {\"id\":\"d02\",\"text\":\"search index\"+\" y\"*74},\n    {\"id\":\"d03\",\"text\":\"search index\"+\" z\"*74},\n    {\"id\":\"d04\",\"text\":\"search index\"},\n]\nexpected=[\n    \"[d01] \"+\"x \"*12+\"search index\"+\" a\"*25,\n    \"[d02] \"+docs[1][\"text\"],\n    \"[d04] search index\",\n]\nstep=deepcopy(fixture[\"backends\"][\"ollama\"][\"ask\"])\nstep[\"request\"][\"body\"][\"messages\"][1][\"content\"]=json.dumps({\"question\":\"search index\",\"evidence\":expected})\nresult={\"answer\":\"search index [doc:d04]\",\"citations\":[\"d04\"]}\nstep[\"response\"][\"body\"][\"message\"][\"content\"]=json.dumps(result)\ntransport=ScriptedTransport([step])\nassert ask(docs,\"search index\",k=4,backend=\"ollama\",transport=transport,env={})==result\ntransport.assert_finished()"
+          }
+        ]
+      },
+      {
+        "name": "缺少云端配置",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "assistant_cli",
+            "args": [
+              "ask",
+              "search index rebuild",
+              "--dataset",
+              "{data}/Q55_rag.json",
+              "--k",
+              "2",
+              "--backend",
+              "deepseek"
+            ],
+            "code": 1,
+            "stderr": "INVALID_CONFIG\n"
+          }
+        ]
+      },
+      {
+        "name": "非北京地址或非标准地址在传输前拒绝",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from assistant_cli import ask\nclass ForbiddenTransport:\n    requests = 0\n    def post(self, *args, **kwargs):\n        self.requests += 1\n        raise AssertionError(\"configuration should be rejected before transport\")\n\ndocuments = [{\"id\": \"d01\", \"text\": \"index rebuild guide\"}]\nfor address in (\n    \"https://fixture.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1\",\n    \"https://fixture.cn-beijing.maas.aliyuncs.com.example.invalid/compatible-mode/v1\",\n    \"http://fixture.cn-beijing.maas.aliyuncs.com/compatible-mode/v1\",\n    \"https://fixture.cn-beijing.maas.aliyuncs.com:8443/compatible-mode/v1\",\n):\n    transport = ForbiddenTransport()\n    env = {\"DASHSCOPE_BASE_URL\": address, \"DASHSCOPE_API_KEY\": \"fixture-qwen\"}\n    try:\n        ask(documents, \"index rebuild\", k=1, backend=\"qwen\", transport=transport, env=env)\n    except ValueError as error:\n        assert str(error) == \"INVALID_CONFIG\"\n    else:\n        raise AssertionError(\"invalid URL accepted\")\n    assert transport.requests == 0"
+          }
+        ]
+      }
+    ],
+    "Q60": [
+      {
+        "name": "首次、重复与更新",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "assistant_suite",
+            "args": [
+              "run",
+              "--input",
+              "{data}/Q60_workflow.txt",
+              "--workdir",
+              "build/q60",
+              "--query",
+              "search rebuild",
+              "--k",
+              "1"
+            ],
+            "json": {
+              "indexed": 2,
+              "snapshot_changed": true,
+              "answer": "Rebuild index\nsearch index rebuild command",
+              "citations": [
+                "d01"
+              ],
+              "trace": [
+                {
+                  "tool": "find_docs",
+                  "result": {
+                    "value": [
+                      {
+                        "id": "d01",
+                        "score": 2
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "module",
+            "target": "assistant_suite",
+            "args": [
+              "run",
+              "--input",
+              "{data}/Q60_workflow.txt",
+              "--workdir",
+              "build/q60",
+              "--query",
+              "search rebuild",
+              "--k",
+              "1"
+            ],
+            "json": {
+              "indexed": 2,
+              "snapshot_changed": false,
+              "answer": "Rebuild index\nsearch index rebuild command",
+              "citations": [
+                "d01"
+              ],
+              "trace": [
+                {
+                  "tool": "find_docs",
+                  "result": {
+                    "value": [
+                      {
+                        "id": "d01",
+                        "score": 2
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "write",
+            "path": "update.txt",
+            "text": "d01|Rebuild index|search index rebuild safely\n"
+          },
+          {
+            "kind": "module",
+            "target": "assistant_suite",
+            "args": [
+              "run",
+              "--input",
+              "update.txt",
+              "--workdir",
+              "build/q60",
+              "--query",
+              "search rebuild",
+              "--k",
+              "1"
+            ],
+            "json": {
+              "indexed": 2,
+              "snapshot_changed": true,
+              "answer": "Rebuild index\nsearch index rebuild safely",
+              "citations": [
+                "d01"
+              ],
+              "trace": [
+                {
+                  "tool": "find_docs",
+                  "result": {
+                    "value": [
+                      {
+                        "id": "d01",
+                        "score": 2
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "无匹配跳过模型后端",
+        "steps": [
+          {
+            "kind": "module",
+            "target": "assistant_suite",
+            "args": [
+              "run",
+              "--input",
+              "{data}/Q60_workflow.txt",
+              "--workdir",
+              "build/q60",
+              "--query",
+              "no matching vocabulary",
+              "--k",
+              "1",
+              "--backend",
+              "qwen"
+            ],
+            "json": {
+              "indexed": 2,
+              "snapshot_changed": true,
+              "answer": null,
+              "citations": [],
+              "trace": [
+                {
+                  "tool": "find_docs",
+                  "result": {
+                    "value": []
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "候选策略用于实际工具",
+        "steps": [
+          {
+            "kind": "write",
+            "path": "in.txt",
+            "text": "a|Notes|index policy refresh\nb|Guide|index refresh schedule\n"
+          },
+          {
+            "kind": "module",
+            "target": "assistant_suite",
+            "args": [
+              "run",
+              "--input",
+              "in.txt",
+              "--workdir",
+              "build/q60",
+              "--query",
+              "index refresh",
+              "--k",
+              "1",
+              "--strategy",
+              "candidate"
+            ],
+            "json": {
+              "indexed": 2,
+              "snapshot_changed": true,
+              "answer": "Guide\nindex refresh schedule",
+              "citations": [
+                "b"
+              ],
+              "trace": [
+                {
+                  "tool": "find_docs",
+                  "result": {
+                    "value": [
+                      {
+                        "id": "b",
+                        "score": 4
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "公开语料通过模型工具闭环",
+        "steps": [
+          {
+            "kind": "probe",
+            "target": "from copy import deepcopy\nimport json\nfrom assistant_suite import run\nfrom public_fixtures import FakeClock, ScriptedTransport\nfixture=json.loads((data/\"Q59_backends.json\").read_text(encoding=\"utf-8\"))\nspec=fixture[\"backends\"][\"deepseek\"]\nsteps=deepcopy(spec[\"agent_steps\"])\nsource=\"Rebuild index\\nsearch index rebuild command\"\nhits=[{\"id\":\"d01\",\"score\":2}]\nquery=\"search rebuild\"\nanswer={\"answer\":source+\" [doc:d01]\",\"citations\":[\"d01\"]}\ninstruction=\"先用原问题调用 find_docs，再返回只含 answer 和 citations 的 JSON。answer 使用一条完整证据并附引用。\"\nmessage=json.dumps({\"question\":query,\"evidence\":[\"[d01] \"+source],\"instruction\":instruction},ensure_ascii=False)\ntools=[{\"type\":\"function\",\"function\":{\"name\":\"find_docs\",\"description\":\"检索资料\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"}},\"required\":[\"query\"],\"additionalProperties\":False}}}]\nassistant=steps[0][\"response\"][\"body\"][\"choices\"][0][\"message\"]\nassistant[\"tool_calls\"][0][\"function\"]={\"name\":\"find_docs\",\"arguments\":json.dumps({\"query\":query})}\nfor step in steps:\n    body=step[\"request\"][\"body\"]\n    body[\"messages\"][1][\"content\"]=message\n    body[\"tools\"]=tools\nsteps[1][\"request\"][\"body\"][\"messages\"][-2]=assistant\nsteps[1][\"request\"][\"body\"][\"messages\"][-1][\"content\"]=json.dumps({\"value\":hits})\nsteps[1][\"response\"][\"body\"][\"choices\"][0][\"message\"][\"content\"]=json.dumps(answer)\ntransport=ScriptedTransport(steps)\nclock=FakeClock()\nactual=run(data/\"Q60_workflow.txt\",\"build\",query,k=1,backend=\"deepseek\",transport=transport,env=spec[\"env\"],now=clock.now,wait=clock.wait)\nassert actual==dict(answer,indexed=2,snapshot_changed=True,trace=[{\"tool\":\"find_docs\",\"result\":{\"value\":hits}}])\ntransport.assert_finished()"
+          }
+        ]
+      }
+    ]
+  }
+}

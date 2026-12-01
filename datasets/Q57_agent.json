@@ -1,0 +1,93 @@
+{
+  "_comment": "Q57；也供 Q58 恢复和 Q59 回放 | Unlicense. 原创 UTF-8 JSON。policies 将主题映射到文本。cases 按编号保存 question 和依次回放的 turns。call 使用 name、arguments，final 使用 text。short 用于测试提前结束。",
+  "policies": {
+    "backup": "每日备份一次。",
+    "reset": "在账户门户中重置密码。"
+  },
+  "cases": {
+    "lookup": {
+      "question": "在哪里重置密码？",
+      "turns": [
+        {
+          "type": "call",
+          "name": "lookup_policy",
+          "arguments": {
+            "topic": "reset"
+          }
+        },
+        {
+          "type": "final",
+          "text": "在账户门户中重置密码。"
+        }
+      ]
+    },
+    "recover": {
+      "question": "多久备份一次？",
+      "turns": [
+        {
+          "type": "call",
+          "name": "calendar",
+          "arguments": {}
+        },
+        {
+          "type": "call",
+          "name": "lookup_policy",
+          "arguments": {
+            "topic": "backup"
+          }
+        },
+        {
+          "type": "final",
+          "text": "每日备份一次。"
+        }
+      ]
+    },
+    "bad_args": {
+      "question": "12 和 3 个单位合计多少？",
+      "turns": [
+        {
+          "type": "call",
+          "name": "sum_units",
+          "arguments": {
+            "a": true,
+            "b": 3
+          }
+        },
+        {
+          "type": "call",
+          "name": "sum_units",
+          "arguments": {
+            "a": 12,
+            "b": 3
+          }
+        },
+        {
+          "type": "final",
+          "text": "共 15 个单位。"
+        }
+      ]
+    },
+    "short": {
+      "question": "请查询归档策略。",
+      "turns": [
+        {
+          "type": "call",
+          "name": "lookup_policy",
+          "arguments": {
+            "topic": "archive"
+          }
+        }
+      ]
+    },
+    "invalid_action": {
+      "question": "请检查异常动作。",
+      "turns": [
+        {
+          "type": "call",
+          "name": "sum_units",
+          "arguments": "{}"
+        }
+      ]
+    }
+  }
+}

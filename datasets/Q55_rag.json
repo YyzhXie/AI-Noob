@@ -1,0 +1,107 @@
+{
+  "_comment": "Q55/Q56/Q59 | Unlicense. UTF-8 JSON。documents 是英文资料。evaluation 保留评测顺序，空 relevant_ids 表示没有相关资料。",
+  "documents": [
+    {
+      "id": "d00",
+      "text": "index policy refresh"
+    },
+    {
+      "id": "d01",
+      "text": "reset password account portal"
+    },
+    {
+      "id": "d02",
+      "text": "change email account portal"
+    },
+    {
+      "id": "d03",
+      "text": "search index rebuild command"
+    },
+    {
+      "id": "d04",
+      "text": "search index refresh schedule"
+    },
+    {
+      "id": "d05",
+      "text": "agent tool timeout retry"
+    },
+    {
+      "id": "d06",
+      "text": "agent tool permission scope"
+    },
+    {
+      "id": "d07",
+      "text": "export report csv file"
+    }
+  ],
+  "evaluation": [
+    {
+      "query": "RESET password!",
+      "relevant_ids": [
+        "d01"
+      ]
+    },
+    {
+      "query": "account portal",
+      "relevant_ids": [
+        "d01",
+        "d02"
+      ]
+    },
+    {
+      "query": "index rebuild",
+      "relevant_ids": [
+        "d03"
+      ]
+    },
+    {
+      "query": "refresh schedule",
+      "relevant_ids": [
+        "d04"
+      ]
+    },
+    {
+      "query": "tool timeout",
+      "relevant_ids": [
+        "d05"
+      ]
+    },
+    {
+      "query": "permission scope",
+      "relevant_ids": [
+        "d06"
+      ]
+    },
+    {
+      "query": "export csv",
+      "relevant_ids": [
+        "d07"
+      ]
+    },
+    {
+      "query": "tool",
+      "relevant_ids": [
+        "d05",
+        "d06"
+      ]
+    },
+    {
+      "query": "weather radar",
+      "relevant_ids": []
+    },
+    {
+      "query": "!!!",
+      "relevant_ids": []
+    },
+    {
+      "query": "index refresh",
+      "relevant_ids": [
+        "d04"
+      ]
+    },
+    {
+      "query": "search radar",
+      "relevant_ids": []
+    }
+  ]
+}

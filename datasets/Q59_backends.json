@@ -1,0 +1,778 @@
+{
+  "_comment": "Q59 | Unlicense. UTF-8 JSON；每个后端含问答和两轮工具调用的请求输入与 HTTP 回包，body 对象需序列化后交给 Transport。凭据为虚拟值。errors 的 body 已是文本。",
+  "query": "search index rebuild",
+  "case_id": "recover",
+  "answer": {
+    "answer": "search index rebuild command [doc:d03]",
+    "citations": [
+      "d03"
+    ]
+  },
+  "agent_result": {
+    "status": "ok",
+    "answer": "每日备份一次。",
+    "trace": [
+      {
+        "tool": "lookup_policy",
+        "result": {
+          "value": "每日备份一次。"
+        }
+      }
+    ]
+  },
+  "backends": {
+    "ollama": {
+      "env": {},
+      "ask": {
+        "request": {
+          "url": "http://127.0.0.1:11434/api/chat",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "body": {
+            "model": "qwen3:0.6b",
+            "stream": false,
+            "think": false,
+            "messages": [
+              {
+                "role": "system",
+                "content": "只回答给定证据中的一条完整片段，并在末尾附一个引用。返回 answer 和 citations 两个 JSON 字段。"
+              },
+              {
+                "role": "user",
+                "content": "{\"question\":\"search index rebuild\",\"evidence\":[\"[d03] search index rebuild command\",\"[d04] search index refresh schedule\"]}"
+              }
+            ]
+          }
+        },
+        "response": {
+          "status": 200,
+          "headers": {},
+          "body": {
+            "message": {
+              "role": "assistant",
+              "content": "{\"answer\":\"search index rebuild command [doc:d03]\",\"citations\":[\"d03\"]}"
+            },
+            "done": true
+          }
+        }
+      },
+      "agent_steps": [
+        {
+          "request": {
+            "url": "http://127.0.0.1:11434/api/chat",
+            "headers": {
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "model": "qwen3:0.6b",
+              "stream": false,
+              "think": false,
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "使用提供的工具获取答案，每轮最多调用一个。"
+                },
+                {
+                  "role": "user",
+                  "content": "多久备份一次？"
+                }
+              ],
+              "tools": [
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_policy",
+                    "description": "查询主题",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "topic": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "topic"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "sum_units",
+                    "description": "相加单位",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "a": {
+                          "type": "integer"
+                        },
+                        "b": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "a",
+                        "b"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "response": {
+            "status": 200,
+            "headers": {},
+            "body": {
+              "message": {
+                "role": "assistant",
+                "content": "",
+                "tool_calls": [
+                  {
+                    "type": "function",
+                    "function": {
+                      "index": 0,
+                      "name": "lookup_policy",
+                      "arguments": {
+                        "topic": "backup"
+                      }
+                    }
+                  }
+                ]
+              },
+              "done": true
+            }
+          }
+        },
+        {
+          "request": {
+            "url": "http://127.0.0.1:11434/api/chat",
+            "headers": {
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "model": "qwen3:0.6b",
+              "stream": false,
+              "think": false,
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "使用提供的工具获取答案，每轮最多调用一个。"
+                },
+                {
+                  "role": "user",
+                  "content": "多久备份一次？"
+                },
+                {
+                  "role": "assistant",
+                  "content": "",
+                  "tool_calls": [
+                    {
+                      "type": "function",
+                      "function": {
+                        "index": 0,
+                        "name": "lookup_policy",
+                        "arguments": {
+                          "topic": "backup"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "role": "tool",
+                  "content": "{\"value\":\"每日备份一次。\"}",
+                  "tool_name": "lookup_policy"
+                }
+              ],
+              "tools": [
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_policy",
+                    "description": "查询主题",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "topic": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "topic"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "sum_units",
+                    "description": "相加单位",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "a": {
+                          "type": "integer"
+                        },
+                        "b": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "a",
+                        "b"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "response": {
+            "status": 200,
+            "headers": {},
+            "body": {
+              "message": {
+                "role": "assistant",
+                "content": "每日备份一次。"
+              },
+              "done": true
+            }
+          }
+        }
+      ]
+    },
+    "deepseek": {
+      "env": {
+        "DEEPSEEK_API_KEY": "fixture-deepseek",
+        "DASHSCOPE_API_KEY": "unused-qwen"
+      },
+      "ask": {
+        "request": {
+          "url": "https://api.deepseek.com/chat/completions",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer fixture-deepseek"
+          },
+          "body": {
+            "model": "deepseek-flash",
+            "stream": false,
+            "thinking": {
+              "type": "disabled"
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "只回答给定证据中的一条完整片段，并在末尾附一个引用。返回 answer 和 citations 两个 JSON 字段。"
+              },
+              {
+                "role": "user",
+                "content": "{\"question\":\"search index rebuild\",\"evidence\":[\"[d03] search index rebuild command\",\"[d04] search index refresh schedule\"]}"
+              }
+            ]
+          }
+        },
+        "response": {
+          "status": 200,
+          "headers": {},
+          "body": {
+            "choices": [
+              {
+                "message": {
+                  "role": "assistant",
+                  "content": "{\"answer\":\"search index rebuild command [doc:d03]\",\"citations\":[\"d03\"]}"
+                },
+                "finish_reason": "stop"
+              }
+            ]
+          }
+        }
+      },
+      "agent_steps": [
+        {
+          "request": {
+            "url": "https://api.deepseek.com/chat/completions",
+            "headers": {
+              "Content-Type": "application/json",
+              "Authorization": "Bearer fixture-deepseek"
+            },
+            "body": {
+              "model": "deepseek-flash",
+              "stream": false,
+              "thinking": {
+                "type": "disabled"
+              },
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "使用提供的工具获取答案，每轮最多调用一个。"
+                },
+                {
+                  "role": "user",
+                  "content": "多久备份一次？"
+                }
+              ],
+              "tools": [
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_policy",
+                    "description": "查询主题",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "topic": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "topic"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "sum_units",
+                    "description": "相加单位",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "a": {
+                          "type": "integer"
+                        },
+                        "b": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "a",
+                        "b"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "response": {
+            "status": 200,
+            "headers": {},
+            "body": {
+              "choices": [
+                {
+                  "message": {
+                    "role": "assistant",
+                    "content": null,
+                    "tool_calls": [
+                      {
+                        "id": "call_deepseek",
+                        "type": "function",
+                        "function": {
+                          "name": "lookup_policy",
+                          "arguments": "{\"topic\":\"backup\"}"
+                        }
+                      }
+                    ]
+                  },
+                  "finish_reason": "tool_calls"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "request": {
+            "url": "https://api.deepseek.com/chat/completions",
+            "headers": {
+              "Content-Type": "application/json",
+              "Authorization": "Bearer fixture-deepseek"
+            },
+            "body": {
+              "model": "deepseek-flash",
+              "stream": false,
+              "thinking": {
+                "type": "disabled"
+              },
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "使用提供的工具获取答案，每轮最多调用一个。"
+                },
+                {
+                  "role": "user",
+                  "content": "多久备份一次？"
+                },
+                {
+                  "role": "assistant",
+                  "content": null,
+                  "tool_calls": [
+                    {
+                      "id": "call_deepseek",
+                      "type": "function",
+                      "function": {
+                        "name": "lookup_policy",
+                        "arguments": "{\"topic\":\"backup\"}"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "role": "tool",
+                  "content": "{\"value\":\"每日备份一次。\"}",
+                  "tool_call_id": "call_deepseek"
+                }
+              ],
+              "tools": [
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_policy",
+                    "description": "查询主题",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "topic": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "topic"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "sum_units",
+                    "description": "相加单位",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "a": {
+                          "type": "integer"
+                        },
+                        "b": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "a",
+                        "b"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "response": {
+            "status": 200,
+            "headers": {},
+            "body": {
+              "choices": [
+                {
+                  "message": {
+                    "role": "assistant",
+                    "content": "每日备份一次。"
+                  },
+                  "finish_reason": "stop"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "qwen": {
+      "env": {
+        "DASHSCOPE_API_KEY": "fixture-qwen",
+        "DASHSCOPE_BASE_URL": "https://fixture.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+        "DEEPSEEK_API_KEY": "unused-deepseek"
+      },
+      "ask": {
+        "request": {
+          "url": "https://fixture.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer fixture-qwen"
+          },
+          "body": {
+            "model": "qwen3-235b-a22b-instruct-2507",
+            "stream": false,
+            "messages": [
+              {
+                "role": "system",
+                "content": "只回答给定证据中的一条完整片段，并在末尾附一个引用。返回 answer 和 citations 两个 JSON 字段。"
+              },
+              {
+                "role": "user",
+                "content": "{\"question\":\"search index rebuild\",\"evidence\":[\"[d03] search index rebuild command\",\"[d04] search index refresh schedule\"]}"
+              }
+            ]
+          }
+        },
+        "response": {
+          "status": 200,
+          "headers": {},
+          "body": {
+            "choices": [
+              {
+                "message": {
+                  "role": "assistant",
+                  "content": "{\"answer\":\"search index rebuild command [doc:d03]\",\"citations\":[\"d03\"]}"
+                },
+                "finish_reason": "stop"
+              }
+            ]
+          }
+        }
+      },
+      "agent_steps": [
+        {
+          "request": {
+            "url": "https://fixture.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+            "headers": {
+              "Content-Type": "application/json",
+              "Authorization": "Bearer fixture-qwen"
+            },
+            "body": {
+              "model": "qwen3-235b-a22b-instruct-2507",
+              "stream": false,
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "使用提供的工具获取答案，每轮最多调用一个。"
+                },
+                {
+                  "role": "user",
+                  "content": "多久备份一次？"
+                }
+              ],
+              "tools": [
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_policy",
+                    "description": "查询主题",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "topic": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "topic"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "sum_units",
+                    "description": "相加单位",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "a": {
+                          "type": "integer"
+                        },
+                        "b": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "a",
+                        "b"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "response": {
+            "status": 200,
+            "headers": {},
+            "body": {
+              "choices": [
+                {
+                  "message": {
+                    "role": "assistant",
+                    "content": null,
+                    "tool_calls": [
+                      {
+                        "id": "call_qwen",
+                        "type": "function",
+                        "function": {
+                          "name": "lookup_policy",
+                          "arguments": "{\"topic\":\"backup\"}"
+                        }
+                      }
+                    ]
+                  },
+                  "finish_reason": "tool_calls"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "request": {
+            "url": "https://fixture.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+            "headers": {
+              "Content-Type": "application/json",
+              "Authorization": "Bearer fixture-qwen"
+            },
+            "body": {
+              "model": "qwen3-235b-a22b-instruct-2507",
+              "stream": false,
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "使用提供的工具获取答案，每轮最多调用一个。"
+                },
+                {
+                  "role": "user",
+                  "content": "多久备份一次？"
+                },
+                {
+                  "role": "assistant",
+                  "content": null,
+                  "tool_calls": [
+                    {
+                      "id": "call_qwen",
+                      "type": "function",
+                      "function": {
+                        "name": "lookup_policy",
+                        "arguments": "{\"topic\":\"backup\"}"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "role": "tool",
+                  "content": "{\"value\":\"每日备份一次。\"}",
+                  "tool_call_id": "call_qwen"
+                }
+              ],
+              "tools": [
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_policy",
+                    "description": "查询主题",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "topic": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "topic"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                {
+                  "type": "function",
+                  "function": {
+                    "name": "sum_units",
+                    "description": "相加单位",
+                    "parameters": {
+                      "type": "object",
+                      "properties": {
+                        "a": {
+                          "type": "integer"
+                        },
+                        "b": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "a",
+                        "b"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "response": {
+            "status": 200,
+            "headers": {},
+            "body": {
+              "choices": [
+                {
+                  "message": {
+                    "role": "assistant",
+                    "content": "每日备份一次。"
+                  },
+                  "finish_reason": "stop"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "status": 401,
+      "code": "AUTH_FAILED",
+      "body": "denied"
+    },
+    {
+      "status": 403,
+      "code": "AUTH_FAILED",
+      "body": "forbidden"
+    },
+    {
+      "status": 408,
+      "code": "TIMEOUT",
+      "body": "timeout"
+    },
+    {
+      "status": 429,
+      "code": "UNAVAILABLE",
+      "body": "rate limited"
+    },
+    {
+      "status": 503,
+      "code": "UNAVAILABLE",
+      "body": "unavailable"
+    },
+    {
+      "status": 404,
+      "code": "INVALID_RESPONSE",
+      "body": "not found"
+    },
+    {
+      "status": 200,
+      "code": "INVALID_RESPONSE",
+      "body": "not JSON"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+build/
+/works/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.venv/
+.env
+.env.*
